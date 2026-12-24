@@ -73,7 +73,7 @@ const I18N = {
         sci_p2: "Para tasas específicas de metabolitos, IVCD se estima asumiendo comportamiento exponencial en el intervalo.",
         q_title: "Lógica de qGlc / qGln (consistente en unidades)",
         q_p1: "Para hacer q comparable, la app convierte g/L a mM usando MW y reporta q en pmol/cell/day.",
-        q_p2: "Convención de signo: q > 0 indica consumo neto; q < 0 indica acumulación neta.",
+        q_p2: "Convención de signo: q > 0 indica consumo neto. Q < 0 indica acumulación neta.",
         warn_title: "Advertencias prácticas",
         warn_p1: "Estos cálculos asumen comportamiento aproximadamente exponencial entre dos muestreos. Si μ es baja o negativa, interpreta IVCD y q con cautela.",
 
@@ -185,7 +185,7 @@ const I18N = {
         sci_p2: "For metabolite-specific rates, IVCD is estimated assuming exponential behavior within the interval.",
         q_title: "qGlc / qGln logic (unit-consistent)",
         q_p1: "To keep q comparable across inputs, the app converts g/L to mM using MW and reports q in pmol/cell/day.",
-        q_p2: "Sign convention: q > 0 indicates net consumption; q < 0 indicates net accumulation.",
+        q_p2: "Sign convention: q > 0 indicates net consumption. Q < 0 indicates net accumulation.",
         warn_title: "Practical warnings",
         warn_p1: "These calculations assume the culture behaves approximately exponentially between the two sampling points. If μ is low or negative, interpret IVCD and q with caution.",
 
