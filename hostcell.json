@@ -1,0 +1,11 @@
+{
+  "name": "PulseGrowth",
+  "subtitle": "Culture kinetics",
+  "repo": "PulseGrowth",
+  "citation": "PulseGrowth: Growth and metabolic rates between samples",
+  "mark": "icon-192.png",
+  "animation": "pending",
+  "legacy_mark": true,
+  "header_extra": "<div class=\"seg\" aria-label=\"Language selector\">\n        <button id=\"lang-es\" type=\"button\" aria-selected=\"true\">ES</button>\n        <button id=\"lang-en\" type=\"button\" aria-selected=\"false\">EN</button>\n      </div>\n      <button class=\"btn-info-badge\" id=\"btn-info\" type=\"button\" aria-label=\"Info\">!</button>\n      <button class=\"btn btn-danger\" id=\"btn-clear-all\" type=\"button\" aria-label=\"Clear all\">\n        <svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\">\n          <path d=\"M3 6h18M8 6V4h8v2M7 6l1 15h8l1-15\"/>\n        </svg>\n      </button>\n      <button class=\"btn btn-install\" id=\"install-btn\" type=\"button\" hidden aria-label=\"Install app\">\n        <svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\">\n          <path d=\"M12 3v10M8 11l4 4 4-4M4 20h16\"/>\n        </svg>\n        <span data-i18n=\"btnInstall\">Instalar</span>\n      </button>",
+  "license": "LICENSE"
+}

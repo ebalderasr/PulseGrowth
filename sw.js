@@ -7,9 +7,17 @@
    - Stale-while-revalidate for same-origin assets
    ========================================== */
 
-const CACHE_NAME = "pulsegrowth-v2";
+const CACHE_NAME = "pulsegrowth-v2-hostcell-20261223";
 
 const APP_SHELL = [
+  "./assets/brand/hostcell.css",
+  "./assets/brand/hostcell.js",
+  "./assets/brand/signature.css",
+  "./assets/brand/signature.js",
+  "./assets/brand/compat.css",
+  "./assets/brand/compat.js",
+  "./CITATION.cff",
+
   "./",
   "./index.html",
   "./manifest.json",

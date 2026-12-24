@@ -7,8 +7,8 @@
 
   <!-- PWA / mobile -->
   <!-- PWA theme colors (light + dark) -->
-  <meta name="theme-color" content="#f2f2f7" media="(prefers-color-scheme: light)" />
-  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
+
+
   <!-- iOS PWA -->
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
@@ -22,28 +22,27 @@
 
   <link rel="stylesheet" href="./src/css/app.css" />
 
+<meta name="theme-color" content="#1a73e8">
+<link rel="stylesheet" href="assets/brand/hostcell.css">
+<link rel="stylesheet" href="assets/brand/compat.css">
+<link rel="stylesheet" href="assets/brand/signature.css">
 </head>
 
-<body>
+<body class="hc-legacy">
 
   <!-- NAV -->
-  <header class="nav" aria-label="PulseGrowth navigation">
-    <!-- Row 1: Brand + Host Cell -->
-    <div class="nav-row nav-row-brand">
-      <div class="brand">
-        <img src="./icon-192.png" alt="PulseGrowth" class="app-icon" />
-        <div class="brand-text">
-          <h1 class="app-title">PulseGrowth</h1>
-          <div class="app-subtitle">Two sampling points, full kinetic picture</div>
-        </div>
+  <!-- hostcell:header -->
+  <header class="hc-header">
+    <div class="hc-header-brand">
+      <div class="hc-logo" aria-hidden="true">
+        <img src="icon-192.png" alt="" width="32" height="32" />
       </div>
-      <a class="hc-suite-pill" href="https://www.hostcell.app" target="_blank" rel="noopener noreferrer" aria-label="Host Cell Lab Suite">
-        <span class="hc-suite-label">Host Cell</span>
-      </a>
+      <div>
+        <h1>PulseGrowth</h1>
+        <p class="brand-subtitle">Culture kinetics</p>
+      </div>
     </div>
-
-    <!-- Row 2: Tools -->
-    <div class="nav-row nav-row-tools">
+    <div class="hc-header-right">
       <div class="seg" aria-label="Language selector">
         <button id="lang-es" type="button" aria-selected="true">ES</button>
         <button id="lang-en" type="button" aria-selected="false">EN</button>
@@ -60,8 +59,11 @@
         </svg>
         <span data-i18n="btnInstall">Instalar</span>
       </button>
+      <button type="button" class="btn-md-text-sm" data-hc-dialog="hc-about">What is PulseGrowth?</button>
+      <button type="button" class="btn-md-text-sm" data-hc-dialog="hc-how">How it works</button>
     </div>
   </header>
+<!-- /hostcell:header -->
 
   <div class="container">
 
@@ -392,20 +394,47 @@
       </section>
     </main>
 
-    <footer class="hc-footer">
-      <div class="hc-footer-inner">
-        <div class="hc-footer-suite">
-          <span class="hc-footer-name">Host Cell Lab Suite</span>
-          <span class="hc-footer-slogan">Practical tools for high-performance biotechnology</span>
+    </div>
+<!-- hostcell:footer -->
+  <footer class="sig">
+    <div class="sig-inner">
+      <div class="sig-main">
+        <div>
+          <p class="sig-person">Emiliano Balderas Ramírez</p>
+          <p class="sig-role">Bioengineer · PhD candidate<br>Instituto de Biotecnología, UNAM</p>
+          <ul class="sig-social">
+            <li><a href="https://ebalderasr.github.io/ebalderasr/" target="_blank" rel="noopener noreferrer">Portfolio</a></li>
+            <li><a href="https://github.com/ebalderasr" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/emilianobalderas/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          </ul>
         </div>
-        <span class="hc-footer-author">© Emiliano Balderas Ramírez</span>
-        <a href="https://github.com/ebalderasr/PulseGrowth" target="_blank" rel="noopener noreferrer" class="hc-footer-github">
-          <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.418 2.865 8.166 6.839 9.489.5.09.682-.217.682-.482 0-.237-.009-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12c0-5.523-4.477-10-10-10z"/></svg>
-          GitHub
-        </a>
+        <div class="sig-stage" data-sig-pending aria-hidden="true"></div>
       </div>
-    </footer>
-  </div>
+      <nav class="sig-links" aria-label="Related software and project links">
+        <ul>
+          <li><a href="https://hostcell.app/" target="_blank" rel="noopener noreferrer">HostCell Lab Suite</a></li>
+          <li><a href="https://ebalderasr.github.io/Clonalyzer-2/" target="_blank" rel="noopener noreferrer">Clonalyzer</a></li>
+          <li><a href="https://ebalderasr.github.io/ysi-processor/" target="_blank" rel="noopener noreferrer">YSI Processor</a></li>
+          <li><a href="https://ebalderasr.github.io/flowjo-sweetspot-web/" target="_blank" rel="noopener noreferrer">FlowJo Sweetspot</a></li>
+          <li><a href="https://ebalderasr.github.io/CellSplit/" target="_blank" rel="noopener noreferrer">CellSplit</a></li>
+          <li><a href="https://ebalderasr.github.io/BioReact-Lite/" target="_blank" rel="noopener noreferrer">BioReact Lite</a></li>
+        </ul>
+        <ul>
+          <li>PulseGrowth</li>
+          <li><a href="https://github.com/ebalderasr/PulseGrowth" target="_blank" rel="noopener noreferrer">Source code</a></li>
+          <li><a href="https://github.com/ebalderasr/PulseGrowth/issues" target="_blank" rel="noopener noreferrer">Report an issue</a></li>
+          <li><a href="https://github.com/ebalderasr/PulseGrowth/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">MIT License</a></li>
+          <li class="sig-cite"><button type="button" aria-expanded="false" aria-controls="sig-citation" data-sig-cite>Cite</button></li>
+        </ul>
+      </nav>
+      <div id="sig-citation" class="sig-citation" hidden>
+        <p>Balderas Ramírez, E. <em>PulseGrowth: Growth and metabolic rates between samples</em> [Computer software]. https://github.com/ebalderasr/PulseGrowth</p>
+        <button type="button" data-sig-copy>Copy</button>
+        <a href="CITATION.cff" download>CITATION.cff</a>
+      </div>
+    </div>
+  </footer>
+<!-- /hostcell:footer -->
 
   <!-- Info sheet -->
   <div class="sheet-backdrop" id="sheet-backdrop" role="dialog" aria-modal="true" aria-labelledby="sheet-title" aria-hidden="true">
@@ -446,5 +475,17 @@
 
   <script src="./src/js/i18n.js"></script>
   <script src="./src/js/app.js"></script>
+
+<dialog id="hc-about" class="md-modal intro-modal" aria-labelledby="hc-about-title">
+ <div class="md-modal-header"><h2 id="hc-about-title">PulseGrowth</h2><button type="button" class="icon-btn" data-hc-close aria-label="Close">×</button></div>
+ <div class="md-modal-body"><p class="intro-lead">Growth and metabolic rates between samples</p></div>
+ <div class="md-modal-footer"><button type="button" class="btn-md-outlined" data-hc-close>Close</button><button type="button" class="btn-md-primary" data-hc-dialog="hc-how">How it works</button></div></dialog>
+<dialog id="hc-how" class="md-modal intro-modal" aria-labelledby="hc-how-title">
+ <div class="md-modal-header"><h2 id="hc-how-title">PulseGrowth · Method</h2><button type="button" class="icon-btn" data-hc-close aria-label="Close">×</button></div>
+ <div class="md-modal-body"><p>Enter the two sampling times and concentrations. Growth uses ln(X2/X1)/Δt; cell integrals normalize consumption and production rates.</p></div>
+ <div class="md-modal-footer"><button type="button" class="btn-md-outlined" data-hc-close>Close</button></div></dialog>
+<script src="assets/brand/hostcell.js"></script>
+<script src="assets/brand/signature.js"></script>
+<script src="assets/brand/compat.js"></script>
 </body>
 </html>
