@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <title>PulseGrowth</title>
+  <desc>Una P abierta y una curva de crecimiento entre dos muestras.</desc>
+  <g stroke="#1a73e8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M22 110V18H62C106 18 106 62 62 62H42" stroke-width="9"/>
+    <path d="M42 103C70 103 60 78 82 78H108 M42 97v12 M108 72v12" stroke-width="5.5"/>
+  </g>
+</svg>
